@@ -1,0 +1,16 @@
+﻿@model ConversorTemperatura.Models.Temperatura
+
+<h1>Celsius para Fahrenheit</h1>
+
+<p>Digite uma temperatura em Celsius:</p>
+
+<form method="post">
+    <input asp-for="Valor" type="number" step="any" />
+
+    <button type="submit">Converter</button>
+</form>
+
+@if (Model.Resultado != 0)
+{
+    <p>Resultado: @Model.Resultado °F</p>
+}

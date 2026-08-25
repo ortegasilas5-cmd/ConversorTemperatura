@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|c:\\users\\3bmod\\silasortega\\pw3\\conversortemperatura\\conversortemperatura\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|solutionrelative:conversortemperatura\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|c:\\users\\3bmod\\silasortega\\pw3\\conversortemperatura\\conversortemperatura\\views\\home\\fahrenheitcelsius.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|solutionrelative:conversortemperatura\\views\\home\\fahrenheitcelsius.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|c:\\users\\3bmod\\silasortega\\pw3\\conversortemperatura\\conversortemperatura\\views\\home\\celsiuskelvin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|solutionrelative:conversortemperatura\\views\\home\\celsiuskelvin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|c:\\users\\3bmod\\silasortega\\pw3\\conversortemperatura\\conversortemperatura\\views\\home\\kelvincelsius.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|solutionrelative:conversortemperatura\\views\\home\\kelvincelsius.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|c:\\users\\3bmod\\silasortega\\pw3\\conversortemperatura\\conversortemperatura\\models\\modeltemperatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|solutionrelative:conversortemperatura\\models\\modeltemperatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|c:\\users\\3bmod\\silasortega\\pw3\\conversortemperatura\\conversortemperatura\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|solutionrelative:conversortemperatura\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|c:\\users\\3bmod\\silasortega\\pw3\\conversortemperatura\\conversortemperatura\\views\\home\\celsiusfahrenheit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{884ECEB6-2DBA-BD90-F6BF-883A4E8AE177}|ConversorTemperatura\\ConversorTemperatura.csproj|solutionrelative:conversortemperatura\\views\\home\\celsiusfahrenheit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CelsiusFahrenheit.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Views\\Home\\CelsiusFahrenheit.cshtml",
+              "RelativeDocumentMoniker": "ConversorTemperatura\\Views\\Home\\CelsiusFahrenheit.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Views\\Home\\CelsiusFahrenheit.cshtml",
+              "RelativeToolTip": "ConversorTemperatura\\Views\\Home\\CelsiusFahrenheit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-25T22:40:40.756Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ConversorTemperatura\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ConversorTemperatura\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-25T23:26:03.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KelvinCelsius.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Views\\Home\\KelvinCelsius.cshtml",
+              "RelativeDocumentMoniker": "ConversorTemperatura\\Views\\Home\\KelvinCelsius.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Views\\Home\\KelvinCelsius.cshtml",
+              "RelativeToolTip": "ConversorTemperatura\\Views\\Home\\KelvinCelsius.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-25T22:42:02.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CelsiusKelvin.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Views\\Home\\CelsiusKelvin.cshtml",
+              "RelativeDocumentMoniker": "ConversorTemperatura\\Views\\Home\\CelsiusKelvin.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Views\\Home\\CelsiusKelvin.cshtml",
+              "RelativeToolTip": "ConversorTemperatura\\Views\\Home\\CelsiusKelvin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-25T22:41:41.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FahrenheitCelsius.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Views\\Home\\FahrenheitCelsius.cshtml",
+              "RelativeDocumentMoniker": "ConversorTemperatura\\Views\\Home\\FahrenheitCelsius.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Views\\Home\\FahrenheitCelsius.cshtml",
+              "RelativeToolTip": "ConversorTemperatura\\Views\\Home\\FahrenheitCelsius.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-25T22:41:13.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ConversorTemperatura\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ConversorTemperatura\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T22:36:20.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ModelTemperatura.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Models\\ModelTemperatura.cs",
+              "RelativeDocumentMoniker": "ConversorTemperatura\\Models\\ModelTemperatura.cs",
+              "ToolTip": "C:\\Users\\3bmod\\silasortega\\PW3\\ConversorTemperatura\\ConversorTemperatura\\Models\\ModelTemperatura.cs",
+              "RelativeToolTip": "ConversorTemperatura\\Models\\ModelTemperatura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T22:34:04.79Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

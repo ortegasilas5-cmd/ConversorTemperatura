@@ -1,0 +1,21 @@
+﻿
+@{
+    <h1>Conversão de Fahrenheit para Celsius</h1>
+
+    <p>
+        Digite uma temperatura em Fahrenheit para convertê-la para Celsius.
+    </p>
+
+    <form method="post">
+        <label>Temperatura em Fahrenheit:</label>
+        <input type="number" step="any" name="valor" />
+
+        <button type="submit">Converter</button>
+    </form>
+
+    @if (ViewBag.Resultado != null)
+    {
+        <p>Resultado: @ViewBag.Resultado °C</p>
+    }
+
+}
