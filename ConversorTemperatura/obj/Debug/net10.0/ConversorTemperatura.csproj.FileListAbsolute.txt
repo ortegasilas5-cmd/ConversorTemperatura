@@ -15,6 +15,7 @@ C:\Users\3bmod\silasortega\PW3\ConversorTemperatura\ConversorTemperatura\obj\Deb
 C:\Users\3bmod\silasortega\PW3\ConversorTemperatura\ConversorTemperatura\obj\Debug\net10.0\ConversorTemperatura.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\3bmod\silasortega\PW3\ConversorTemperatura\ConversorTemperatura\obj\Debug\net10.0\ConversorTemperatura.RazorAssemblyInfo.cache
 C:\Users\3bmod\silasortega\PW3\ConversorTemperatura\ConversorTemperatura\obj\Debug\net10.0\ConversorTemperatura.RazorAssemblyInfo.cs
+C:\Users\3bmod\silasortega\PW3\ConversorTemperatura\ConversorTemperatura\obj\Debug\net10.0\ConversorTemperatura.sourcelink.json
 C:\Users\3bmod\silasortega\PW3\ConversorTemperatura\ConversorTemperatura\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\3bmod\silasortega\PW3\ConversorTemperatura\ConversorTemperatura\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\3bmod\silasortega\PW3\ConversorTemperatura\ConversorTemperatura\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json

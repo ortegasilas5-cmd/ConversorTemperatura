@@ -3,31 +3,69 @@
 }
 
 <div class="text-center">
+
     <h1>Conversor de Temperaturas</h1>
 
     <p>Escolha uma conversão:</p>
 
-    <div>
-        <a href="/Home/CelsiusFahrenheit">
+    <select id="conversao">
+        <option value="">-- Escolha uma conversão --</option>
+
+        <option value="/Home/CelsiusFahrenheit">
             Celsius → Fahrenheit
-        </a>
-    </div>
+        </option>
 
-    <div>
-        <a href="/Home/FahrenheitCelsius">
+        <option value="/Home/FahrenheitCelsius">
             Fahrenheit → Celsius
-        </a>
-    </div>
+        </option>
 
-    <div>
-        <a href="/Home/CelsiusKelvin">
+        <option value="/Home/CelsiusKelvin">
             Celsius → Kelvin
-        </a>
-    </div>
+        </option>
 
-    <div>
-        <a href="/Home/KelvinCelsius">
+        <option value="/Home/KelvinCelsius">
             Kelvin → Celsius
-        </a>
-    </div>
+        </option>
+
+        <option value="/Home/CelsiusRankine">
+            Celsius → Rankine
+        </option>
+
+        <option value="/Home/RankineCelsius">
+            Rankine → Celsius
+        </option>
+
+        <option value="/Home/CelsiusReaumur">
+            Celsius → Réaumur
+        </option>
+
+        <option value="/Home/ReaumurCelsius">
+            Réaumur → Celsius
+        </option>
+
+    </select>
+
+    <br />
+    <br />
+
+    <button onclick="irParaConversao()">
+        Converter
+    </button>
+
 </div>
+
+<script>
+
+    function irParaConversao() {
+
+        var conversao = document.getElementById("conversao").value;
+
+        if (conversao != "") {
+            window.location.href = conversao;
+        }
+        else {
+            alert("Escolha uma conversão.");
+        }
+    }
+
+</script>

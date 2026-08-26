@@ -1,0 +1,19 @@
+﻿@{
+    <h1>Conversão de Réaumur para Celsius</h1>
+
+    <p>
+        Digite uma temperatura em Réaumur para convertê-la para Celsius.
+    </p>
+
+    <form method="post">
+        <label>Temperatura em Réaumur:</label>
+        <input type="number" step="any" name="valor" />
+
+        <button type="submit">Converter</button>
+    </form>
+
+    @if (ViewBag.Resultado != null)
+    {
+        <p>Resultado: @ViewBag.Resultado °C</p>
+    }
+}

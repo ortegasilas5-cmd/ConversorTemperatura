@@ -1,0 +1,19 @@
+﻿@{
+    <h1>Conversão de Celsius para Rankine</h1>
+
+    <p>
+        Digite uma temperatura em Celsius para convertê-la para Rankine.
+    </p>
+
+    <form method="post">
+        <label>Temperatura em Celsius:</label>
+        <input type="number" step="any" name="valor" />
+
+        <button type="submit">Converter</button>
+    </form>
+
+    @if (ViewBag.Resultado != null)
+    {
+        <p>Resultado: @ViewBag.Resultado °R</p>
+    }
+}
